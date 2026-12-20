@@ -9,7 +9,7 @@
 
 </div>
 
-## 🐸 About me
+## About me
 
 <img align="right" width="240" alt="Pixel frog typing at a computer" src="https://media1.tenor.com/m/YUzRkMOL-3EAAAAC/programming-computer-frog.gif" />
 
